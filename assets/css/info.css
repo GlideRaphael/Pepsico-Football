@@ -1,0 +1,65 @@
+.bg-gol {
+  width: 100%;
+}
+
+.pts-30 {
+  display: none;
+  position: absolute;
+  width: 40%;
+  bottom: 44.6%;
+  left: 30.44%;
+}
+
+.pts-50 {
+  display: none;
+  top: 21%;
+  position: absolute;
+  width: 84%;
+  left: 8.2%;
+}
+
+#lado70e {
+  display: none;
+  position: absolute;
+  right: 70.8%;
+  width: 21%;
+  top: 33.4%;
+}
+
+#lado70d {
+    display: none;
+    position: absolute;
+    left: 71.3%;
+    width: 21%;
+    top: 33.4%;
+}
+
+#lado100e {
+  display: none;
+  position: absolute;
+  left: 6.9%;
+  width: 14.8%;
+  top: 26%;
+}
+
+#lado100d {
+  display: none;
+  position: absolute;
+  left: 78.5%;
+  width: 14.8%;
+  top: 26%;
+}
+
+.pts-100 {
+  display: none;
+  position: absolute;
+  width: 60%;
+}
+
+.info-explicacao {
+  /* display: none; */
+  position: absolute;
+  top: 0%;
+  width: 70%;
+  left: 15%;
+}

@@ -1,0 +1,86 @@
+.container-conteudo {
+    background-color: white;
+
+}
+
+.bg-campo {
+    width: 100%;
+}
+
+.placa-livelo {
+    display: none;
+    position: absolute;
+    width: 72%;
+    top: 0%;
+    left: 14%;
+    z-index: 2;
+}
+
+.txtChute {
+    display: none;
+    position: absolute;
+    font-size: 2.6vw;
+    color: white;
+    top: 24%;
+    width: 100%;
+    text-align: center;
+    z-index: 2;
+}
+
+.txtChute img {
+    animation: rotateBall 2s linear forwards infinite;
+}
+
+@keyframes rotateBall {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.texto-home {
+    display: none;
+    position: absolute;
+    top: 17%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 5.5vw;
+    font-family: Gilderoy-Heavy;
+    z-index: 2;
+}
+
+.logo {
+    display: none;
+    position: absolute;
+    top: 29%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    width: 9%;
+}
+
+.logo img {
+    width: 100%;
+}
+
+/* Text Gradient CSS */
+.text-gradient {
+    color: #2965a1;
+    background-image: linear-gradient(135deg, #2965a1 67%, #4a9ec4 77%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.marcas {
+    display: none;
+    position: absolute;
+    top: 34.5%;
+    left: 21%;
+    width: 57%;
+    z-index: 2;
+}

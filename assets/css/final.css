@@ -1,0 +1,110 @@
+.bg-final {
+  position: absolute;
+  width: 100%;
+}
+
+.placar-final {
+  opacity: 0;
+  position: absolute;
+  z-index: 1;
+  width: 73%;
+  top: -1%;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: showSlideUp 1s ease forwards;
+}
+
+@keyframes showSlideUp {
+  from {
+    top: -55%;
+    opacity: 0;
+  }
+
+  to {
+    top: -1%;
+    opacity: 1;
+  }
+}
+
+.pontuacao {
+  display: none;
+  z-index: 2;
+  position: absolute;
+  font-family: ESPNProLoud-MediumOblique;
+  font-size: 5.5vw;
+  top: 24%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  color: #2a0e48;
+  /* display: flex; */
+  align-items: center;
+}
+
+.pontuacao[style*='display: block'] {
+  display: flex !important;
+}
+
+.txtPontos {
+  /* position: absolute; */
+  left: 48%;
+}
+
+.score {
+  /* position: absolute; */
+  left: 37.5%;
+  font-weight: bold;
+}
+
+.consolo-final {
+  display: none;
+  position: absolute;
+  z-index: 1;
+  width: 65%;
+  top: -1%;
+  display: none;
+  left: 17.6%;
+}
+
+
+.melhorChute {
+  display: none;
+  z-index: 2;
+  position: absolute;
+  /* width: 93%; */
+  font-family: Curiosity-TWDC-L;
+  text-align: center;
+  font-size: 3.2vw;
+  color: white;
+  top: 33%;
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+}
+
+.logo {
+  display: none;
+  position: absolute;
+  top: 29%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 9%;
+  z-index: 1;
+}
+
+.logo img {
+  width: 100%;
+}
+
+.parabens {
+  display: none;
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #2a0e48;
+  font-size: 12.5vw;
+  font-family: ESPNProLoud-MediumOblique;
+  font-style: italic;
+  z-index: 1;
+}
